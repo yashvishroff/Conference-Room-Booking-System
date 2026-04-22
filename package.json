@@ -1,0 +1,13 @@
+{
+  "name": "conference-system",
+  "version": "1.0.0",
+  "description": "C-Backed Conference Room Booker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "helmet": "^7.1.0"
+  }
+}
